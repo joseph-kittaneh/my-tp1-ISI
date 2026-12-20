@@ -222,7 +222,6 @@ export default function usePlaylists() {
         currentTime: readonly(currentTime),
         duration: readonly(duration),
         repeatMode: readonly(repeatMode),
-        loadPlaylists,
         playTrack,
         togglePlayPause,
         setRepeatMode,
