@@ -37,7 +37,7 @@ Il est placé dans `App.vue`, en dehors de `<RouterView />` et sans `controls` :
 ## Extensions réalisées
 Branche : `extension`
 
-- Le serveur se lance avec `npm start` dans `server/` (le script `dev` cité dans le sujet n'existe pas).
+- Le serveur se lance avec `npm start` dans `server/` .
 - Au chargement (`onMounted` dans `App.vue`), un GET restaure les listes, la liste sélectionnée et le compteur `lastId`.
 - À chaque modification (liste créée, supprimée ou sélectionnée, titre ajouté, supprimé ou défectueux), un POST avec `Content-Type: application/json` envoie les données.
 - Seuls les titres ajoutés par lien sont sauvegardés : les titres `isFile` sont filtrés.
