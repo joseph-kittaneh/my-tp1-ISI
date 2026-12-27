@@ -1,6 +1,9 @@
 <script setup>
+import { onMounted } from "vue";
+import usePlaylists from "./composables/usePlaylists";
 import usePlayer from "./composables/usePlayer";
 
+const { load } = usePlaylists();
 const {
     audio,
     repeatMode,
@@ -8,6 +11,8 @@ const {
     playNext,
     skipBroken,
 } = usePlayer();
+
+onMounted(load);
 </script>
 
 <template>

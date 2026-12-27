@@ -16,7 +16,7 @@ function getFileName(link) {
 
 function addLink() {
     if (url.value) {
-        addTrack(title.value || getFileName(url.value), url.value);
+        addTrack(title.value || getFileName(url.value), url.value, false);
         url.value = "";
         title.value = "";
     }
@@ -25,7 +25,7 @@ function addLink() {
 function addFile() {
     const file = fileInput.value.files[0];
     if (file) {
-        addTrack(title.value || file.name, URL.createObjectURL(file));
+        addTrack(title.value || file.name, URL.createObjectURL(file), true);
         fileInput.value.value = "";
         title.value = "";
     }
